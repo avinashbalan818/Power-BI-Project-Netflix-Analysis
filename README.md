@@ -1,8 +1,10 @@
 🎬 Netflix Content Analysis Dashboard | Power BI
 
-"Power BI" (https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
-"Status" (https://img.shields.io/badge/Project-Completed-success)
-"Domain" (https://img.shields.io/badge/Domain-Data%20Analytics-red)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+
+![Status](https://img.shields.io/badge/Project-Completed-success)
+
+![Domain](https://img.shields.io/badge/Domain-Data%20Analytics-red)
 
 📌 Project Overview
 
