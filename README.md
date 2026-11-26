@@ -1,4 +1,5 @@
 🎬 Netflix Content Analysis Dashboard | Power BI
+
 ![Netflix Dashboard Preview](Dashboard_Preview.png)
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
